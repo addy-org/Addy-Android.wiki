@@ -1,5 +1,5 @@
 Welcome to the Addy-Android wiki!
-h2. Introduction
+## Introduction
 
 You can contribute to Addy-Smart-Addresses/Addy-Android by opening a Pull Request.
 
